@@ -70,11 +70,6 @@ $total_rusak = mysqli_num_rows($q_rusak);
                 <div class="text-3xl font-bold text-gray-800"><?php echo $total_peminjaman; ?></div>
                 <div class="text-green-500 text-xs mt-2 font-medium">Sedang Membawa Alat</div>
             </div>
-             <div class="bg-white p-6 rounded-lg shadow-md border-l-4">
-                <div class="text-gray-500 text-sm font-semibold uppercase">Total alat yang aman</div>
-                <div class="text-3xl font-bold text-gray-800"><?php echo $total_aman; ?></div>
-                <div class="text-blue-500 text-xs mt-2 font-medium">Data Alat Aman
-            </div>
         </div>
 
         <div class="mt-10 bg-white p-8 rounded-lg shadow-md">
